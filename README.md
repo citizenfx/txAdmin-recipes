@@ -11,6 +11,7 @@ Please check the **[Recipe Documentation Page](https://github.com/tabarra/txAdmi
 - [vMenu Enhanced](https://github.com/TomGrobbe/vMenu)
 - [StreetKings](https://github.com/streetkings-fivem/txAdminRecipe)
 - [WarfareTacticsV (Real-Time Strategy)](https://github.com/FiveM-RTS-WarfareTactics/txAdminRecipe)
+- [vRP](https://github.com/vRP-framework/vRP) (recipe: https://zap-hosting.com/txadmin-recipes/vrp.yaml)
 - [VORP Core](https://github.com/VORPCORE/VORP_txAdmin)
 - [~~QBCore Framework~~](https://github.com/qbcore-framework/txAdminRecipe) (deprecated)
 - [~~ZAP-Hosting ESX Pack~~](https://github.com/zap-fivem/esx_12_recipe) (deprecated)

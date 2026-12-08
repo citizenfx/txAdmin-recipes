@@ -43,6 +43,13 @@
     },
     {
         "engine": 3,
+        "name": "vRP",
+        "tags": ["fivem", "roleplay"],
+        "description": "The classic open-source vRP 2 roleplay framework: characters, jobs, inventory, phone, homes, garages & more.",
+        "url": "https://zap-hosting.com/txadmin-recipes/vrp.yaml"
+    },
+    {
+        "engine": 3,
         "name": "RedM Basic Server (CFX Default)",
         "tags": ["redm"],
         "description": "A minimal server, without framework, with just the config required to run a RedM server.",
